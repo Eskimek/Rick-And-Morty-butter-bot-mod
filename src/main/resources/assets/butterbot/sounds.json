@@ -1,0 +1,18 @@
+{
+  "butter_bot_spawn": {
+    "sounds": [
+      {
+        "name": "butterbot:whatismypurpose",
+        "stream": false
+      }
+    ]
+  },
+  "butter_bot_ambient": {
+    "sounds": [
+      {
+        "name": "butterbot:robotsounds",
+        "stream": false
+      }
+    ]
+  }
+}

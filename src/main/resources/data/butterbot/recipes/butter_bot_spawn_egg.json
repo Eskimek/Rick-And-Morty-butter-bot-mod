@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    ".R.",
+    "###"
+  ],
+  "key": {
+    "B": {
+      "item": "butterbot:cpu"
+    },
+    ".": {
+      "item": "minecraft:redstone_block"
+    },
+    "R": {
+      "item": "minecraft:repeater"
+    },
+    "#": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "result": {
+    "item": "butterbot:butter_bot_spawn_egg"
+  }
+}

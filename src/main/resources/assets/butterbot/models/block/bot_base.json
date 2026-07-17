@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/block",
+  "loader": "forge:obj",
+  "model": "butterbot:models/block/bot_base.obj",
+  "flip_v": true,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "texture0": "butterbot:block/bot_base",
+    "particle": "butterbot:block/bot_base"
+  }
+}

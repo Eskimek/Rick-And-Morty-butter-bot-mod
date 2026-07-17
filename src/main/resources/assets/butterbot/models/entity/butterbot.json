@@ -1,0 +1,10 @@
+{
+  "loader": "forge:obj",
+  "model": "butterbot:models/entity/butterbot.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "textures": {
+    "texture0": "butterbot:entity/butterbot",
+    "particle": "butterbot:entity/butterbot"
+  }
+}

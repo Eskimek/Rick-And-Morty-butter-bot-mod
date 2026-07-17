@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    ".#.",
+    "#N#",
+    ".#."
+  ],
+  "key": {
+    ".": {
+      "item": "minecraft:redstone_block"
+    },
+    "#": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "N": {
+      "item": "butterbot:cpu"
+    }
+  },
+  "result": {
+    "item": "butterbot:bot_base"
+  }
+}
